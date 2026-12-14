@@ -18,9 +18,14 @@ Install the app from the App Store. On first launch, leave the demo details in p
 
 To manage a live server, sign in with your QuickBox Pro administrator account over HTTPS. Some system and network details require a read API key.
 
-| Applications | System | Streaming |
-| :---: | :---: | :---: |
-| ![Demo services showing running, stopped and update states](Applications.png) | ![CPU, memory, swap and disk usage with live graphs](System.png) | ![Active playback, transcoding counts and recent library additions](Streaming.png) |
+<table>
+  <tr><th width="33%">Applications</th><th width="33%">System</th><th width="33%">Streaming</th></tr>
+  <tr>
+    <td width="33%"><img src="Applications.png" width="100%" alt="Demo services showing running, stopped and update states"></td>
+    <td width="33%"><img src="System.png" width="100%" alt="CPU, memory, swap and disk usage with live graphs"></td>
+    <td width="33%"><img src="Streaming.png" width="100%" alt="Active playback, transcoding counts and recent library additions"></td>
+  </tr>
+</table>
 
 ## What you can do
 
